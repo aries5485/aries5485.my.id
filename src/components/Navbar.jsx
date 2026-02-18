@@ -64,7 +64,16 @@ const Navbar = () => {
                                 <a
                                     key={link.name}
                                     href={link.href}
-                                    onClick={() => setIsOpen(false)}
+                                    onClick={(e) => {
+                                        e.preventDefault();
+                                        setIsOpen(false);
+                                        const target = document.querySelector(link.href);
+                                        if (target) {
+                                            setTimeout(() => {
+                                                target.scrollIntoView({ behavior: 'smooth' });
+                                            }, 300);
+                                        }
+                                    }}
                                     className="text-gray-600 hover:text-primary text-lg font-medium"
                                 >
                                     {link.name}
