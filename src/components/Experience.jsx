@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Briefcase } from 'lucide-react';
+import { Briefcase, Download } from 'lucide-react';
 
 const experiences = [
     {
@@ -91,6 +91,34 @@ const Experience = () => {
                         </motion.div>
                     ))}
                 </div>
+
+                {/* Download CV Button */}
+                <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5, delay: 0.3 }}
+                    viewport={{ once: true }}
+                    className="text-center mt-8"
+                >
+                    <div className="flex flex-wrap items-center justify-center gap-4">
+                        <a
+                            href="/CV_Ricky_Maulana_2026.pdf"
+                            download="CV Ricky Maulana 2026.pdf"
+                            className="inline-flex items-center gap-3 px-8 py-4 bg-primary text-white font-semibold rounded-xl shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                        >
+                            <Download size={20} />
+                            Download CV
+                        </a>
+                        <a
+                            href="/Portfolio_Ricky_Maulana_072024.pdf"
+                            download="Portfolio_Ricky Maulana_072024.pdf"
+                            className="inline-flex items-center gap-3 px-8 py-4 border-2 border-primary text-primary font-semibold rounded-xl shadow-lg hover:bg-primary hover:text-white hover:shadow-xl hover:scale-105 transition-all duration-300"
+                        >
+                            <Download size={20} />
+                            Download Portfolio
+                        </a>
+                    </div>
+                </motion.div>
             </div>
         </section>
     );
