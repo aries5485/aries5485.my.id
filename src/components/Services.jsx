@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Palette, Layout, Video, Code, Printer } from 'lucide-react';
+import { Palette, Layout, Video, Code, Printer, Box } from 'lucide-react';
 
 const services = [
     {
@@ -27,6 +27,11 @@ const services = [
         icon: <Printer size={40} />,
         title: 'Print & Scan',
         description: 'Print Digital seperti spanduk, brosur, x-banner, roll banner, sticker, kartu nama, dsb. Scan dokumen dan lainnya.'
+    },
+    {
+        icon: <Box size={40} />,
+        title: '3D CAD Design',
+        description: 'Desain 3D CAD dengan ukuran presisi untuk casing/enclosure elektronik, komponen mekanik, prototipe siap cetak 3D, dan lainnya.'
     },
 ];
 
